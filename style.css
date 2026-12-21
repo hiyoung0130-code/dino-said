@@ -1,0 +1,152 @@
+* {
+    word-break: keep-all;
+}
+
+html {
+    font-size: 0.75vw;
+    overflow-x: clip;
+}
+
+section {
+    text-align: center;
+}
+
+h1 {
+    font-size: 3rem;
+}
+
+h2 {
+    font-size: 2.3rem;
+}
+
+h3 {
+    font-size: 2rem;
+}
+
+h4 {
+    font-size: 1.7rem;
+}
+
+dt {
+    font-size: 2.0rem;
+    margin-inline-start: 0;
+}
+
+p {
+    font-size: 1.1rem;
+}
+
+dd {
+    font-size: 1.2rem;
+}
+
+.dl1 dt:hover {
+    color: #007529;
+    transform: scale(2.0);
+    position: fixed;
+    top: 20px;
+    left: 200px;
+}
+
+.dl2 dt:hover {
+    color: #007529;
+    transform: scale(2.0);
+    position: fixed;
+    top: 20px;
+    right: 200px;
+}
+
+.dl1 dd {
+    display: none;
+}
+
+.dl2 dd {
+    display: none;
+}
+
+section :hover {
+    color: #007529;
+    transform: scale(1.4);
+}
+
+
+.dl1:hover dd {
+    display: block;
+    font-size: 1.2rem;
+    color: #00cf48;
+}
+
+.dl2:hover dd {
+    display: block;
+    font-size: 1.2rem;
+    color: #00cf48;
+}
+
+.dl1 {
+    writing-mode: horizontal-tb;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    position: absolute;
+    top: 0vh;
+    left: 3vw;
+    text-align: left;
+}
+
+.dl2 {
+    writing-mode: horizontal-tb;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    position: absolute;
+    top: 0vh;
+    right: 1vw;
+    text-align: right;
+}
+
+
+@media screen and (max-width: 900px) {
+    html {
+        font-size: 18px;
+    }
+
+    dt {
+        font-size: 1.15rem;
+    }
+
+    dd {
+        font-size: 0.95rem;
+    }
+
+    p {
+        font-size: 0.95rem;
+    }
+
+    .dl1 dt:hover {
+        color: #007529;
+        transform: scale(1.25);
+        position: fixed;
+        top: 3vmin;
+        left: 24vw;
+    }
+    
+    .dl2 dt:hover {
+        color: #007529;
+        transform: scale(1.25);
+        position: fixed;
+        top: 3vmin;
+        right: 24vw;
+    }
+
+    .dl1:hover dd {
+        display: block;
+        font-size: 0.8rem;
+        color: #00cf48;
+    }
+    
+    .dl2:hover dd {
+        display: block;
+        font-size: 0.8rem;
+        color: #00cf48;
+    }
+}
